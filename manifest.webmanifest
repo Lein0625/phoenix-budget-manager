@@ -1,0 +1,29 @@
+{
+  "name": "Phoenix-Budget Manager",
+  "short_name": "Phoenix Budget",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17131d",
+  "theme_color": "#D92525",
+  "description": "Gestion financière personnelle et suivi taxi-moto",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
